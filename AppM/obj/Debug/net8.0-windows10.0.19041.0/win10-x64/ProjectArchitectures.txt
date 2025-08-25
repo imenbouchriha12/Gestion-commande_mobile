@@ -1,0 +1,1 @@
+C:\Users\DELL\Desktop\AppM\AppM.csproj;x64

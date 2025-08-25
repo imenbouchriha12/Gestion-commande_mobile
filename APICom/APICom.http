@@ -1,0 +1,6 @@
+@APICom_HostAddress = http://localhost:5261
+
+GET {{APICom_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

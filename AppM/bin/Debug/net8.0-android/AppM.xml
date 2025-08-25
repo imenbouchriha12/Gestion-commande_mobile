@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AppM</name>
+    </assembly>
+    <members>
+        <member name="T:AppM.Helpers.Settings">
+            <summary>
+            This is the Settings static class that can be used in your Core solution or in any
+            of your client applications. All settings are laid out the same exact way with getters
+            and setters.
+            </summary>
+        </member>
+    </members>
+</doc>

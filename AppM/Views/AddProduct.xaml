@@ -1,0 +1,12 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppM.Views.AddProduct"
+             Title="Add Product">
+    <StackLayout Padding="20">
+        <Entry x:Name="nameEntry" Placeholder="Product Name" />
+        <Entry x:Name="descriptionEntry" Placeholder="Description" />
+        <Entry x:Name="priceEntry" Placeholder="Price" Keyboard="Numeric" />
+        <Entry x:Name="quantityEntry" Placeholder="Quantity" Keyboard="Numeric" />
+        <Button Text="Add Product" Clicked="OnAddProductClicked" />
+    </StackLayout>
+</ContentPage>

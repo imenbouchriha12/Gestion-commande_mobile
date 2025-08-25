@@ -1,0 +1,494 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\APICom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\apicom.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:apicom.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\dataaccesslayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:dataaccesslayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\migrations\\20241230145154_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:migrations\\20241230145154_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AuthDemoDB1/True/SqlTable/dbo.GetUserByIds.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\getuserbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\getuserbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\APICom\\Migrations\\20241231143729_AddCartAndCartItemEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20241231143729_AddCartAndCartItemEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\repository\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:repository\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\paramusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\paramusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\model\\applicationuserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:model\\applicationuserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\APICom\\APICom.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APICom.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\AppData\\Local\\Temp\\.vsdbgsrc\\1cfd75d69c890cbb91b8192638aaa96ef9f473a44c4c814dffa093d8ade745ab\\__Error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\utility\\dbclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:utility\\dbclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|c:\\users\\dell\\desktop\\apicom\\utility\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4821DAD8-100F-4208-8071-66BCEBDC68D3}|APICom.csproj|solutionrelative:utility\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "APICom.http",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\APICom.http",
+              "RelativeDocumentMoniker": "APICom.http",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\APICom.http",
+              "RelativeToolTip": "APICom.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-01-09T10:57:43.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-09T08:48:55.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-09T08:48:35.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T18:01:16.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T17:59:15.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\Cart.cs",
+              "RelativeDocumentMoniker": "Model\\Cart.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\Cart.cs",
+              "RelativeToolTip": "Model\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T17:55:48.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv2IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T14:06:00.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20241230145154_AddProductTable.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Migrations\\20241230145154_AddProductTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241230145154_AddProductTable.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Migrations\\20241230145154_AddProductTable.cs",
+              "RelativeToolTip": "Migrations\\20241230145154_AddProductTable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T15:04:18.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAqwMQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T14:06:08.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\CartRepository.cs",
+              "RelativeToolTip": "Repository\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T18:00:04.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T14:51:21.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\DataAccessLayer\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\DataAccessLayer\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T14:50:48.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T15:36:01.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Model\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ApplicationUser.cs",
+              "RelativeToolTip": "Model\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T11:22:42.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "Repository\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T14:05:49.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dbo.GetUserByIds.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AuthDemoDB1/True/SqlTable/dbo.GetUserByIds.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/AuthDemoDB1/True/SqlTable/dbo.GetUserByIds.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-31T15:23:20.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetUserById.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\GetUserById.cs",
+              "RelativeDocumentMoniker": "Model\\GetUserById.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\GetUserById.cs",
+              "RelativeToolTip": "Model\\GetUserById.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:37:50.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20241231143729_AddCartAndCartItemEntities.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Migrations\\20241231143729_AddCartAndCartItemEntities.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241231143729_AddCartAndCartItemEntities.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Migrations\\20241231143729_AddCartAndCartItemEntities.cs",
+              "RelativeToolTip": "Migrations\\20241231143729_AddCartAndCartItemEntities.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:37:29.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAL4UAAAAAAAAAAAkwNEUAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2024-12-30T15:19:51.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Model\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\Product.cs",
+              "RelativeToolTip": "Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T12:10:20.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\IAccountRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T15:34:42.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Repository\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Repository\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T15:35:24.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-30T14:30:02.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Model\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\RefreshToken.cs",
+              "RelativeToolTip": "Model\\RefreshToken.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T11:23:32.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ParamUserModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ParamUserModel.cs",
+              "RelativeDocumentMoniker": "Model\\ParamUserModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ParamUserModel.cs",
+              "RelativeToolTip": "Model\\ParamUserModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T11:23:12.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationUserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ApplicationUserRoles.cs",
+              "RelativeDocumentMoniker": "Model\\ApplicationUserRoles.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Model\\ApplicationUserRoles.cs",
+              "RelativeToolTip": "Model\\ApplicationUserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T11:22:49.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "__Error.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\AppData\\Local\\Temp\\.vsdbgsrc\\1cfd75d69c890cbb91b8192638aaa96ef9f473a44c4c814dffa093d8ade745ab\\__Error.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1cfd75d69c890cbb91b8192638aaa96ef9f473a44c4c814dffa093d8ade745ab\\__Error.cs",
+              "ToolTip": "C:\\Users\\DELL\\AppData\\Local\\Temp\\.vsdbgsrc\\1cfd75d69c890cbb91b8192638aaa96ef9f473a44c4c814dffa093d8ade745ab\\__Error.cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1cfd75d69c890cbb91b8192638aaa96ef9f473a44c4c814dffa093d8ade745ab\\__Error.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAkwHwAAAAgAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T12:47:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "APICom.csproj.user",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\APICom.csproj.user",
+              "RelativeDocumentMoniker": "APICom.csproj.user",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\APICom.csproj.user",
+              "RelativeToolTip": "APICom.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2024-11-25T18:05:13.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DbClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Utility\\DbClientFactory.cs",
+              "RelativeDocumentMoniker": "Utility\\DbClientFactory.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Utility\\DbClientFactory.cs",
+              "RelativeToolTip": "Utility\\DbClientFactory.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAYAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:16:52.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SQLHelper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\APICom\\Utility\\SQLHelper.cs",
+              "RelativeDocumentMoniker": "Utility\\SQLHelper.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\APICom\\Utility\\SQLHelper.cs",
+              "RelativeToolTip": "Utility\\SQLHelper.cs",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAAAHcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T16:19:24.275Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
